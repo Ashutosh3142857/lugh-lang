@@ -125,6 +125,12 @@
    "forks": 0,
    "watchers": 0,
    "open_issues": 0
+  },
+  "2026-12-09": {
+   "stars": 1,
+   "forks": 0,
+   "watchers": 0,
+   "open_issues": 0
   }
  },
  "crates": {
@@ -142,7 +148,7 @@
   "v0.7.1": 1,
   "v0.7.0": 1
  },
- "updated": "2026-12-08 13:40 UTC",
+ "updated": "2026-12-09 15:29 UTC",
  "views": {
   "2026-11-03": {
    "count": 0,
@@ -281,6 +287,10 @@
    "uniques": 0
   },
   "2026-12-07": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-08": {
    "count": 0,
    "uniques": 0
   }
@@ -425,15 +435,19 @@
   "2026-12-07": {
    "count": 15,
    "uniques": 8
+  },
+  "2026-12-08": {
+   "count": 22,
+   "uniques": 14
   }
  },
  "referrers": {
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "items": [
    {
     "referrer": "github.com",
-    "count": 14,
-    "uniques": 2
+    "count": 13,
+    "uniques": 1
    },
    {
     "referrer": "ashutosh3142857.github.io",
@@ -493,18 +507,19 @@
   "2026-12-04": 17,
   "2026-12-05": 29,
   "2026-12-06": 10,
-  "2026-12-07": 9
+  "2026-12-07": 9,
+  "2026-12-08": 19
  },
  "traffic_14d": {
   "views": {
-   "count": 31,
-   "uniques": 13,
-   "as_of": "2026-12-08"
+   "count": 23,
+   "uniques": 5,
+   "as_of": "2026-12-09"
   },
   "clones": {
-   "count": 454,
-   "uniques": 187,
-   "as_of": "2026-12-08"
+   "count": 423,
+   "uniques": 176,
+   "as_of": "2026-12-09"
   }
  }
 }
