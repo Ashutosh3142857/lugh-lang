@@ -173,6 +173,12 @@
    "forks": 0,
    "watchers": 0,
    "open_issues": 0
+  },
+  "2026-12-17": {
+   "stars": 1,
+   "forks": 0,
+   "watchers": 0,
+   "open_issues": 0
   }
  },
  "crates": {
@@ -190,7 +196,7 @@
   "v0.7.1": 1,
   "v0.7.0": 1
  },
- "updated": "2026-12-16 13:44 UTC",
+ "updated": "2026-12-17 08:51 UTC",
  "views": {
   "2026-11-03": {
    "count": 0,
@@ -361,6 +367,10 @@
    "uniques": 0
   },
   "2026-12-15": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-16": {
    "count": 1,
    "uniques": 1
   }
@@ -537,15 +547,19 @@
   "2026-12-15": {
    "count": 9,
    "uniques": 9
+  },
+  "2026-12-16": {
+   "count": 27,
+   "uniques": 17
   }
  },
  "referrers": {
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-17",
   "items": [
    {
     "referrer": "github.com",
-    "count": 2,
-    "uniques": 2
+    "count": 1,
+    "uniques": 1
    }
   ]
  },
@@ -612,14 +626,14 @@
  },
  "traffic_14d": {
   "views": {
-   "count": 6,
+   "count": 5,
    "uniques": 4,
-   "as_of": "2026-12-16"
+   "as_of": "2026-12-17"
   },
   "clones": {
-   "count": 286,
-   "uniques": 140,
-   "as_of": "2026-12-16"
+   "count": 291,
+   "uniques": 144,
+   "as_of": "2026-12-17"
   }
  }
 }
